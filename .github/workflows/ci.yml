@@ -19,3 +19,5 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python -m pytest -q
       - run: python -m compileall -q app.py main.py src fusion
+      - name: Verify the Pages bundle
+        run: python .github/stage_pages.py _site
