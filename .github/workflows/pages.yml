@@ -20,15 +20,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/configure-pages@v5
-      - name: Stage the standalone viewers
-        run: |
-          mkdir -p _site
-          cp web/publish_index.html _site/index.html
-          cp web/archive.html _site/propeller.html
-          cp web/index.html _site/preview.html
-          cp web/variable-pitch.html _site/variable-pitch.html
-          cp outputs/variable_pitch/{gear-detail.png,labelled-cutaway.png,variable-pitch-concept.f3d} _site/
-          touch _site/.nojekyll
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Stage and verify the standalone viewers
+        run: python .github/stage_pages.py _site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
