@@ -56,7 +56,6 @@ def run(args):
     raw = ROOT/"data/raw"
     output = ROOT/"outputs"/"archive" if args.full else ROOT/"outputs"
     output.mkdir(parents=True, exist_ok=True)
-    measurements, geometry = load_data(ROOT/"data/preview")
     if args.full:
         from src.archive_data import inventory_volumes, load_thin_electric
         from src.grouped import grouped_validation, search
@@ -85,6 +84,11 @@ def run(args):
         metrics["source_scope"] = "UIUC Volumes 1 and 4 measurements with separately identified APC geometry proxies"
         metrics["join_audit"] = audit
     else:
+        preview = ROOT/"data/preview"
+        if not any(preview.glob("*.txt")):
+            raise ValueError("Preview input files are local. Acquire the public source archives with "
+                             "python download_data.py, then run python main.py --full.")
+        measurements, geometry = load_data(preview)
         model, metrics, predictions = train(measurements)
         design, sections, candidates = optimise(measurements, geometry, model, metrics, args.diameter, args.rpm, args.speed, args.thrust)
         metrics["source_scope"] = "UIUC Volume 1 transcribed preview"
