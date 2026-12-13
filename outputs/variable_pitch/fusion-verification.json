@@ -1,0 +1,29 @@
+{
+  "source_design_id": "62ffb947c9a5",
+  "imported_components": 16,
+  "verified_joints": [
+    "Main shaft rotation",
+    "Right radial pitch",
+    "Left radial pitch",
+    "Axial piston travel"
+  ],
+  "neutral_pose_verified_before_export": true,
+  "piston_and_crosshead_share_rigid_actuator_component": true,
+  "piston_dome_interference_screen_mm": [
+    -4,
+    0,
+    4
+  ],
+  "gear_pitch_radius_mm": 11.0,
+  "coupling": "Both Fusion and Streamlit apply rack travel divided by the gear pitch radius.",
+  "reopened_neutral_pose_verified": true,
+  "dome_shell_found": true,
+  "verified_axial_body_travel_mm": [
+    3.0,
+    3.0
+  ],
+  "verified_blade_joint_angles_deg": [
+    -15.62612324799826,
+    15.62612324799826
+  ]
+}

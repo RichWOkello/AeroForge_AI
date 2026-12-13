@@ -1,0 +1,15 @@
+{
+  "design_id": "6f8ab97b8f08",
+  "section_payload_sha256": "ab4b6bd8960ea11d150a3a54ebdf271b6834eff1cf066bd82276b573be9294a1",
+  "section_mode": "spline",
+  "timeline_entries": 79,
+  "parameters": 21,
+  "body_count": 1,
+  "volume_mm3": 40234.371235393584,
+  "bounding_box_mm": [
+    279.4,
+    53.086,
+    16.406401446532115
+  ],
+  "viewport_capture": true
+}

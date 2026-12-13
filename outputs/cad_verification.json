@@ -1,0 +1,13 @@
+{
+  "design_id": "6f8ab97b8f08",
+  "solid_valid": true,
+  "solid_count": 1,
+  "volume_mm3": 40178.961467624846,
+  "bounding_box_mm": [
+    279.50110095691616,
+    53.11556497754215,
+    16.388777844253504
+  ],
+  "mesh_watertight": true,
+  "CAD_engine": "CadQuery/OpenCascade; not native Fusion"
+}

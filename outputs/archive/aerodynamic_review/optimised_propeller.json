@@ -1,0 +1,17 @@
+{
+  "diameter_mm": 345,
+  "requested_diameter_mm": 345,
+  "rpm": 6000,
+  "air_speed_m_s": 10,
+  "blades": 2,
+  "target_thrust_N": 5,
+  "diameter_fallback": false,
+  "bore_radius_mm": 4.83,
+  "parent_design_id": "2012606d8abd",
+  "hub_radius_mm": 18.0,
+  "hub_height_mm": 13.0,
+  "thrust_screen_pass": false,
+  "acceptance": "unsupported",
+  "source_scope": "Hub transition study using the archived blade stations and a trial inboard loft",
+  "design_id": "62ffb947c9a5"
+}

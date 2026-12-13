@@ -1,0 +1,39 @@
+{
+  "rows": 212,
+  "designs": 6,
+  "runs": 12,
+  "selected_model": "extra_trees",
+  "selection_cv_scaled_mae": {
+    "ridge": 0.22864032078060267,
+    "quadratic_ridge": 0.4089639662953261,
+    "extra_trees": 0.20801140508141888,
+    "random_forest": 0.21136064628217696
+  },
+  "nested_group_holdout": {
+    "CT": {
+      "MAE": 0.023448100990408494,
+      "RMSE": 0.02758875655223176,
+      "R2": 0.6483181818842991
+    },
+    "CP": {
+      "MAE": 0.013070102179898357,
+      "RMSE": 0.014919093319267279,
+      "R2": 0.455877178064683
+    }
+  },
+  "outer_model_choices": [
+    "ridge",
+    "random_forest",
+    "random_forest",
+    "random_forest",
+    "extra_trees",
+    "ridge"
+  ],
+  "empirical_abs_error_p90": [
+    0.047559337936507934,
+    0.023199279414751906
+  ],
+  "uncertainty_note": "Empirical pooled grouped residual quantile; not a calibrated confidence interval.",
+  "source_scope": "UIUC Volume 1 transcribed preview",
+  "dataset_sha256": "5a184890a0f8dcda562fb7d2107b9ca1e3082eb0553c3396b37fe936239962a2"
+}

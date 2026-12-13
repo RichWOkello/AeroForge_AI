@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+data/raw/*
+!data/raw/.gitkeep
+.uv-cache/
+.runtime/
+!.streamlit/config.toml
+.streamlit/secrets.toml
+/data/preview/*.txt
+/outputs/**/measurements.csv
+/outputs/**/heldout_predictions.csv

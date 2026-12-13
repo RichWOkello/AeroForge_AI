@@ -1,0 +1,398 @@
+{
+  "selected_model": "extra_trees_leaf_6",
+  "inner_scores": {
+    "mean": 0.7032773934070173,
+    "linear": 0.2919372105750636,
+    "quadratic": 0.27219825682679816,
+    "extra_trees_leaf_2": 0.22424478303594522,
+    "extra_trees_leaf_6": 0.22327777300786755,
+    "extra_trees_leaf_16": 0.23648004472457168
+  },
+  "validation": {
+    "propeller": {
+      "model": {
+        "CT": {
+          "MAE": 0.006987757162639719,
+          "RMSE": 0.011008167491350161,
+          "design_macro_MAE": 0.007800057893989056
+        },
+        "CP": {
+          "MAE": 0.00415034833160065,
+          "RMSE": 0.006333591919552549,
+          "design_macro_MAE": 0.004508925667588519
+        }
+      },
+      "mean_baseline": {
+        "CT": {
+          "MAE": 0.03588583418405965,
+          "RMSE": 0.04160307327980609,
+          "design_macro_MAE": 0.03596408409361747
+        },
+        "CP": {
+          "MAE": 0.01425262887020815,
+          "RMSE": 0.01756424800983966,
+          "design_macro_MAE": 0.0141426948296239
+        }
+      },
+      "folds": [
+        {
+          "groups": [
+            "13x10",
+            "18x10",
+            "20x10",
+            "apcsf_11x3.8"
+          ],
+          "model": "linear",
+          "inner_scores": {
+            "mean": 0.6531178187963154,
+            "linear": 0.1664855787343008,
+            "quadratic": 0.17541476887369073,
+            "extra_trees_leaf_2": 0.17281963927380228,
+            "extra_trees_leaf_6": 0.17617444505708718,
+            "extra_trees_leaf_16": 0.18023833863342542
+          }
+        },
+        {
+          "groups": [
+            "13x65",
+            "14x85",
+            "21x13",
+            "apcsf_10x4.7"
+          ],
+          "model": "extra_trees_leaf_6",
+          "inner_scores": {
+            "mean": 0.6588180794109308,
+            "linear": 0.2563415070601779,
+            "quadratic": 0.2483854468571716,
+            "extra_trees_leaf_2": 0.21632144328311098,
+            "extra_trees_leaf_6": 0.2141677981033881,
+            "extra_trees_leaf_16": 0.22469678677568855
+          }
+        },
+        {
+          "groups": [
+            "13x8",
+            "16x8",
+            "apcsf_9x4.7",
+            "apcsf_9x6"
+          ],
+          "model": "quadratic",
+          "inner_scores": {
+            "mean": 0.6414901947496428,
+            "linear": 0.20356045205788226,
+            "quadratic": 0.10713987645722103,
+            "extra_trees_leaf_2": 0.2334301781558228,
+            "extra_trees_leaf_6": 0.2324179457224987,
+            "extra_trees_leaf_16": 0.2378913077712012
+          }
+        },
+        {
+          "groups": [
+            "14x7",
+            "16x12",
+            "18x8",
+            "apcsf_11x7"
+          ],
+          "model": "quadratic",
+          "inner_scores": {
+            "mean": 0.6364738855215561,
+            "linear": 0.20985445752167853,
+            "quadratic": 0.16593089710504588,
+            "extra_trees_leaf_2": 0.17315494512470891,
+            "extra_trees_leaf_6": 0.17643796924610516,
+            "extra_trees_leaf_16": 0.18998717485659808
+          }
+        },
+        {
+          "groups": [
+            "12x10",
+            "12x6",
+            "12x8",
+            "18x12"
+          ],
+          "model": "extra_trees_leaf_2",
+          "inner_scores": {
+            "mean": 0.640560729868978,
+            "linear": 0.26313842744168836,
+            "quadratic": 0.21975439555637716,
+            "extra_trees_leaf_2": 0.20146989342876526,
+            "extra_trees_leaf_6": 0.20436537490570073,
+            "extra_trees_leaf_16": 0.21668945182895497
+          }
+        },
+        {
+          "groups": [
+            "14x10",
+            "16x10",
+            "apcsf_10x7",
+            "apcsf_11x4.7"
+          ],
+          "model": "quadratic",
+          "inner_scores": {
+            "mean": 0.6396690721093632,
+            "linear": 0.26149884569023607,
+            "quadratic": 0.2338926917804774,
+            "extra_trees_leaf_2": 0.24158327496734178,
+            "extra_trees_leaf_6": 0.2456502082013698,
+            "extra_trees_leaf_16": 0.2510179495980332
+          }
+        }
+      ]
+    },
+    "family": {
+      "model": {
+        "CT": {
+          "MAE": 0.060086014721427564,
+          "RMSE": 0.10479255918781835,
+          "design_macro_MAE": 0.07014660048173763
+        },
+        "CP": {
+          "MAE": 0.04647311092488434,
+          "RMSE": 0.07485186845554061,
+          "design_macro_MAE": 0.05312846288456258
+        }
+      },
+      "mean_baseline": {
+        "CT": {
+          "MAE": 0.03578005911214521,
+          "RMSE": 0.04149946107012823,
+          "design_macro_MAE": 0.03587280285004613
+        },
+        "CP": {
+          "MAE": 0.016214679104161574,
+          "RMSE": 0.020325023227663205,
+          "design_macro_MAE": 0.01614341563012306
+        }
+      },
+      "folds": [
+        {
+          "groups": [
+            "APC Slow Flyer"
+          ],
+          "model": "quadratic",
+          "inner_scores": {
+            "mean": 0.5958155723497154,
+            "linear": 0.14772552159239807,
+            "quadratic": 0.11812230642950292,
+            "extra_trees_leaf_2": 0.13817113446169338,
+            "extra_trees_leaf_6": 0.14006055512078847,
+            "extra_trees_leaf_16": 0.1427969183942101
+          }
+        },
+        {
+          "groups": [
+            "APC Thin Electric"
+          ],
+          "model": "extra_trees_leaf_2",
+          "inner_scores": {
+            "mean": 0.7561298252557636,
+            "linear": 0.32617316135223684,
+            "quadratic": 0.7727440760460906,
+            "extra_trees_leaf_2": 0.2221700065527561,
+            "extra_trees_leaf_6": 0.2274635612887751,
+            "extra_trees_leaf_16": 0.2522141820739065
+          }
+        }
+      ]
+    },
+    "volume": {
+      "model": {
+        "CT": {
+          "MAE": 0.060086014721427564,
+          "RMSE": 0.10479255918781835,
+          "design_macro_MAE": 0.07014660048173763
+        },
+        "CP": {
+          "MAE": 0.04647311092488434,
+          "RMSE": 0.07485186845554061,
+          "design_macro_MAE": 0.05312846288456258
+        }
+      },
+      "mean_baseline": {
+        "CT": {
+          "MAE": 0.03578005911214521,
+          "RMSE": 0.04149946107012823,
+          "design_macro_MAE": 0.03587280285004613
+        },
+        "CP": {
+          "MAE": 0.016214679104161574,
+          "RMSE": 0.020325023227663205,
+          "design_macro_MAE": 0.01614341563012306
+        }
+      },
+      "folds": [
+        {
+          "groups": [
+            "1"
+          ],
+          "model": "quadratic",
+          "inner_scores": {
+            "mean": 0.5958155723497154,
+            "linear": 0.14772552159239807,
+            "quadratic": 0.11812230642950292,
+            "extra_trees_leaf_2": 0.13817113446169338,
+            "extra_trees_leaf_6": 0.14006055512078847,
+            "extra_trees_leaf_16": 0.1427969183942101
+          }
+        },
+        {
+          "groups": [
+            "4"
+          ],
+          "model": "extra_trees_leaf_2",
+          "inner_scores": {
+            "mean": 0.7561298252557636,
+            "linear": 0.32617316135223684,
+            "quadratic": 0.7727440760460906,
+            "extra_trees_leaf_2": 0.2221700065527561,
+            "extra_trees_leaf_6": 0.2274635612887751,
+            "extra_trees_leaf_16": 0.2522141820739065
+          }
+        }
+      ]
+    }
+  },
+  "group_bound_CT_lower_CP_upper": [
+    0.033107010012368265,
+    0.016553505006184133
+  ],
+  "calibration_designs": [
+    "18x10",
+    "16x8",
+    "14x10",
+    "12x6",
+    "12x8",
+    "12x10",
+    "16x10",
+    "20x10",
+    "14x85"
+  ],
+  "calibration_note": "Split conformal 90% joint one-sided bound under exchangeable Thin Electric design groups; does not certify interpolated geometry or diameter proxies.",
+  "fit_designs": [
+    "13x10",
+    "13x65",
+    "13x8",
+    "14x7",
+    "16x12",
+    "18x12",
+    "18x8",
+    "21x13",
+    "apcsf_10x4.7",
+    "apcsf_10x7",
+    "apcsf_11x3.8",
+    "apcsf_11x4.7",
+    "apcsf_11x7",
+    "apcsf_9x4.7",
+    "apcsf_9x6"
+  ],
+  "source_scope": "UIUC Volumes 1 and 4 measurements with separately identified APC geometry proxies",
+  "join_audit": {
+    "volume_4_input": "complete UIUC archive",
+    "volume_4_text_files": 145,
+    "matched_products": [
+      "12x10",
+      "12x6",
+      "12x8",
+      "13x10",
+      "13x65",
+      "13x8",
+      "14x10",
+      "14x7",
+      "14x85",
+      "16x10",
+      "16x12",
+      "16x8",
+      "18x10",
+      "18x12",
+      "18x8",
+      "20x10",
+      "21x13"
+    ],
+    "matches": 17,
+    "runs": 128,
+    "observations": 2453,
+    "exclusions": {
+      "outside_forward_thin_electric_schema": 17
+    },
+    "geometry_identity": "exact product code; current manufacturer geometry proxy",
+    "acceptance_blocker": "UIUC specimen true diameters and airfoil geometry remain unverified",
+    "volume_1": {
+      "matches": 7,
+      "runs": 48,
+      "observations": 757,
+      "geometry_identity": "UIUC exact geometry/run identifier"
+    },
+    "archive_volume_inventory": {
+      "volume-1": {
+        "extensions": {
+          ".pdf": 3,
+          ".html": 3,
+          ".txt": 1116,
+          ".png": 774,
+          ".jpg": 158
+        },
+        "text_headers": {
+          "J CT CP eta": 898,
+          "RPM CT CP": 139,
+          "r/R c/R beta": 79
+        }
+      },
+      "volume-2": {
+        "extensions": {
+          ".html": 3,
+          ".txt": 414,
+          ".png": 405,
+          ".jpg": 2
+        },
+        "text_headers": {
+          "J CT CP eta": 291,
+          "RPM CT CP": 68,
+          "r/R c/R beta": 53,
+          "RPM average = 4042": 1,
+          "r/R t/c": 1
+        }
+      },
+      "volume-3": {
+        "extensions": {
+          ".html": 2,
+          ".txt": 319,
+          ".png": 160
+        },
+        "text_headers": {
+          "J CT CP eta": 279,
+          "RPM CT CP": 40
+        }
+      },
+      "volume-4": {
+        "extensions": {
+          ".html": 2,
+          ".txt": 145,
+          ".png": 68
+        },
+        "text_headers": {
+          "J CT CP eta": 127,
+          "RPM CT CP": 17,
+          "RPM average = 3030": 1
+        }
+      }
+    },
+    "uiuc_archive": {
+      "archive": "UIUC-propDB.zip",
+      "url": "https://m-selig.ae.illinois.edu/props/download/UIUC-propDB.zip",
+      "sha256": "089b66db10391b9a3ad53aac1b95fa63d24bb7130f0dc1e6a4e7d971c5645995",
+      "verification": "publisher MD5",
+      "files": 3652
+    },
+    "apc_archive": {
+      "archive": "PE0-FILES_WEB-202602.zipx",
+      "url": "https://www.apcprop.com/wp-content/uploads/2026/02/PE0-FILES_WEB-202602.zipx",
+      "sha256": "85a97375dd9ffaeb38022cef1b5d79ac86c56f2960e9917369ad0e55ce37df38",
+      "verification": "pinned SHA-256 of official download",
+      "files": 453
+    }
+  },
+  "rows": 3210,
+  "designs": 24,
+  "runs": 176,
+  "dataset_sha256": "94b90f2161e17058ef924a4d72daedfabee64efc76b1259b71073deb70f5871f"
+}

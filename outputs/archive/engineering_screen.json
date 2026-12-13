@@ -1,0 +1,41 @@
+{
+  "design_id": "2012606d8abd",
+  "aerodynamic_simulation": {
+    "thrust_N": 8.807337023345939,
+    "torque_Nm": 0.2288880221800837,
+    "shaft_power_W": 143.81458579512972,
+    "induced_velocity_m_s": 2.965843586157112,
+    "tip_mach_assumed": 0.31824410704188155,
+    "root_cutoff_r_over_R": 0.19,
+    "converged": true,
+    "clipped_polar_fraction": 0.0,
+    "method": "Blade element estimate with uniform actuator-disk induction and assumed lift/drag polars."
+  },
+  "structural_screen": {
+    "assumed_density_kg_m3": 1700,
+    "outboard_mass_per_blade_g": 10.873861074160011,
+    "centrifugal_force_N": 340.2366060845629,
+    "axial_bending_moment_Nm": 0.3413422168666152,
+    "nominal_combined_stress_MPa": 6.874483685497013,
+    "method": "Section polygon properties and cantilever loads. Hub stress concentration, material allowables, fatigue and modal response require separate verification."
+  },
+  "manufacturing_concept": {
+    "design_id": "2012606d8abd",
+    "concept_stock_envelope_mm": [
+      351.0000002000002,
+      71.5500002,
+      24.830354315369462
+    ],
+    "geometry_gate": true,
+    "fixtures_verified": false,
+    "machine_verified": false,
+    "tool_access_verified": false,
+    "process": [
+      "Inspect material stock and define bore datum and rotation axis.",
+      "Prove fixturing and keep supporting stock around both blades.",
+      "Simulate both setup orientations for tool, holder and fixture clearance.",
+      "Inspect chord, twist, tip thickness, bore concentricity and static balance.",
+      "Obtain independent aerodynamic and structural review before powered testing."
+    ]
+  }
+}

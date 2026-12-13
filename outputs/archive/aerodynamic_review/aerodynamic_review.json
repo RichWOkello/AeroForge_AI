@@ -1,0 +1,79 @@
+{
+  "parent_design_id": "2012606d8abd",
+  "study_id": "62ffb947c9a5",
+  "operating_point": {
+    "rpm": 6000,
+    "J": 0.2898550724637681,
+    "air_speed_m_s": 10
+  },
+  "archived_hub_diameter_mm": 65.55,
+  "trial_hub_diameter_mm": 36.0,
+  "parent_comparison": [
+    {
+      "product": "13x65",
+      "apc_file": "13x65E-PERF.PE0",
+      "apc_hub_diameter_mm": 20.32,
+      "uiuc_runs": [
+        "apce_13x65_0543od_5967.txt",
+        "apce_13x65_0545od_6960.txt"
+      ],
+      "interpolated_measured_CT_CP": [
+        0.07522185520101614,
+        0.03426415335787612
+      ],
+      "assumed_polar_CT_CP": [
+        0.05247848384508871,
+        0.02497172364958127
+      ],
+      "relative_error_percent_CT_CP": [
+        -30.235057743723665,
+        -27.119974660511645
+      ]
+    },
+    {
+      "product": "14x7",
+      "apc_file": "14x7E-PERF.PE0",
+      "apc_hub_diameter_mm": 20.32,
+      "uiuc_runs": [
+        "apce_14x7_1012od_5963.txt",
+        "apce_14x7_1013od_6038.txt"
+      ],
+      "interpolated_measured_CT_CP": [
+        0.07192474095647498,
+        0.03232945302428555
+      ],
+      "assumed_polar_CT_CP": [
+        0.05003172416929872,
+        0.023596785966593845
+      ],
+      "relative_error_percent_CT_CP": [
+        -30.43878434046047,
+        -27.011490269049137
+      ]
+    }
+  ],
+  "tested_polar_sensitivity": [
+    {
+      "zero_lift_deg": -1.0,
+      "profile_drag": 0.025,
+      "predicted_thrust_N": 7.613388091639219
+    },
+    {
+      "zero_lift_deg": -2.0,
+      "profile_drag": 0.018,
+      "predicted_thrust_N": 8.807337023345939
+    },
+    {
+      "zero_lift_deg": -3.0,
+      "profile_drag": 0.013,
+      "predicted_thrust_N": 10.01242718776021
+    }
+  ],
+  "exposed_blade_baseline_thrust_N": 8.807337023345939,
+  "exposed_blade_trial_thrust_N": 8.838271922206289,
+  "baseline_reynolds_min_max": [
+    11161.875028146545,
+    113710.94920295473
+  ],
+  "limitations": "Assumed airfoil polars, uniform induction, no tip-loss calibration or hub/nacelle flow model. The trial hub and root dimensions have no airframe fit or structural verification."
+}

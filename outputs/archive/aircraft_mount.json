@@ -1,0 +1,51 @@
+{
+  "design_id": "2012606d8abd",
+  "bore_diameter_mm": 9.66,
+  "shaft_diameter_mm": 9.46,
+  "clearance_mm": 0.1999999999999993,
+  "bolt_circle_diameter_mm": 60.0,
+  "bolt_hole_diameter_mm": 4.5,
+  "parts": [
+    {
+      "name": "Airframe adapter plate",
+      "outer": 36.0,
+      "inner": 8.0,
+      "bottom": -49.7625,
+      "top": -44.7625,
+      "fixed": true
+    },
+    {
+      "name": "Motor housing",
+      "outer": 25.0,
+      "inner": 5.33,
+      "bottom": -44.7625,
+      "top": -12.7625,
+      "fixed": true
+    },
+    {
+      "name": "Drive shaft",
+      "outer": 4.73,
+      "inner": 0.0,
+      "bottom": -39.7625,
+      "top": 12.7625,
+      "fixed": false
+    },
+    {
+      "name": "Drive flange",
+      "outer": 13.0,
+      "inner": 4.73,
+      "bottom": -11.7625,
+      "top": -7.762499999999999,
+      "fixed": false
+    },
+    {
+      "name": "Front retainer",
+      "outer": 11.0,
+      "inner": 4.73,
+      "bottom": 7.762499999999999,
+      "top": 12.7625,
+      "fixed": false
+    }
+  ],
+  "assumptions": "Illustrative adapter, housing, drive flange and retainer. Aircraft structure, fasteners, thread and bearing details require engineering inputs."
+}

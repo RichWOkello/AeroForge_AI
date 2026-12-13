@@ -1,0 +1,11 @@
+{
+  "design_id": "2012606d8abd",
+  "joint": "Propeller shaft rotation",
+  "axis": "+Z",
+  "degrees_of_freedom": 1,
+  "tested_rotation_degrees": 59.99999999999999,
+  "timeline_entries": 21,
+  "fixed_occurrence_grounded": true,
+  "rotor_transform_changed": true,
+  "airframe_transform_unchanged": true
+}

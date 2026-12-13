@@ -1,0 +1,119 @@
+{
+  "source_design_id": "62ffb947c9a5",
+  "diameter_mm": 345,
+  "gear_pitch_radius_mm": 11.0,
+  "rack_sector_and_dome_actuator_screen_mm": [
+    -4,
+    -3,
+    -2,
+    -1,
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "piston_dome_interference_screen_mm": [
+    -4,
+    0,
+    4
+  ],
+  "parts": [
+    {
+      "key": "adapter",
+      "name": "Aircraft adapter",
+      "color": "#607083",
+      "role": "fixed"
+    },
+    {
+      "key": "housing",
+      "name": "Drive housing",
+      "color": "#97a6b3",
+      "role": "fixed"
+    },
+    {
+      "key": "shaft",
+      "name": "Drive shaft and web",
+      "color": "#d4a146",
+      "role": "hub"
+    },
+    {
+      "key": "barrel",
+      "name": "Hub barrel",
+      "color": "#b67e49",
+      "role": "hub"
+    },
+    {
+      "key": "right_bearing",
+      "name": "Right pitch bearing",
+      "color": "#d8dce2",
+      "role": "hub"
+    },
+    {
+      "key": "left_bearing",
+      "name": "Left pitch bearing",
+      "color": "#d8dce2",
+      "role": "hub"
+    },
+    {
+      "key": "right_blade",
+      "name": "Right blade and trunnion",
+      "color": "#315775",
+      "role": "right_blade"
+    },
+    {
+      "key": "left_blade",
+      "name": "Left blade and trunnion",
+      "color": "#315775",
+      "role": "left_blade"
+    },
+    {
+      "key": "right_gear",
+      "name": "Right blade gear sector",
+      "color": "#e5aa3e",
+      "role": "right_blade"
+    },
+    {
+      "key": "left_gear",
+      "name": "Left blade gear sector",
+      "color": "#e5aa3e",
+      "role": "left_blade"
+    },
+    {
+      "key": "right_rack",
+      "name": "Right axial gear rack",
+      "color": "#f07743",
+      "role": "actuator"
+    },
+    {
+      "key": "left_rack",
+      "name": "Left axial gear rack",
+      "color": "#f07743",
+      "role": "actuator"
+    },
+    {
+      "key": "crosshead",
+      "name": "Axial crosshead and rod",
+      "color": "#c86e32",
+      "role": "actuator"
+    },
+    {
+      "key": "piston",
+      "name": "Piston",
+      "color": "#e0a440",
+      "role": "actuator"
+    },
+    {
+      "key": "dome",
+      "name": "Dome shell (piston cylinder)",
+      "color": "#327a85",
+      "role": "hub"
+    },
+    {
+      "key": "spinner",
+      "name": "Spinner shell",
+      "color": "#cad7e4",
+      "role": "hub"
+    }
+  ]
+}

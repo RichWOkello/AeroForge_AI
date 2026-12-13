@@ -1,0 +1,18 @@
+{
+  "design_id": "2012606d8abd",
+  "section_payload_sha256": "d57ba53b52f5e25f57a5ac1716bcb1fe8c2c62d6b579192e2c745b1439d5fb44",
+  "section_mode": "spline",
+  "timeline_entries": 79,
+  "parameters": 21,
+  "body_count": 1,
+  "volume_mm3": 64200.88887749792,
+  "bounding_box_mm": [
+    345.00000000000006,
+    65.55,
+    18.83358255153747
+  ],
+  "viewport_capture": true,
+  "reopened_archive": true,
+  "bore_parameter_edit_verified": true,
+  "bore_edit_test_volume_delta_mm3": 81.50493787999835
+}

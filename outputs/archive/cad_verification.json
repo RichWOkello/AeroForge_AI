@@ -1,0 +1,20 @@
+{
+  "design_id": "2012606d8abd",
+  "solid_valid": true,
+  "solid_count": 1,
+  "volume_mm3": 64222.51249639569,
+  "bounding_box_mm": [
+    345.0000002000002,
+    65.5500002,
+    18.830354315369462
+  ],
+  "mesh_bounding_box_mm": [
+    345.0,
+    65.54920196533203,
+    18.820030212402344
+  ],
+  "mesh_watertight": true,
+  "CAD_engine": "CadQuery/OpenCascade",
+  "loft": "smooth section splines",
+  "section_payload_sha256": "d57ba53b52f5e25f57a5ac1716bcb1fe8c2c62d6b579192e2c745b1439d5fb44"
+}
