@@ -2,11 +2,13 @@
 import hashlib
 import json
 from pathlib import Path
+from types import SimpleNamespace
 
 import numpy as np
 import pandas as pd
 import pytest
 
+import main
 from src.archive_data import inventory_volumes, load_thin_electric, tunnel_rows
 from src.assistant import ask
 from src.core import ROOT
@@ -15,6 +17,25 @@ from src.grouped import search
 from src.mount import mount_spec, shaft_motion
 from src.variable_pitch import PITCH_RADIUS_MM, governor_trace, load_parts, pitch_figure, pitch_state
 from review_aerodynamics import measured_at
+
+
+def test_full_build_uses_archive_when_preview_is_absent(tmp_path, monkeypatch):
+    volume = tmp_path/"data/raw/uiuc/volume-1/data"
+    volume.mkdir(parents=True)
+    monkeypatch.setattr(main, "ROOT", tmp_path)
+
+    class ArchiveReached(Exception):
+        pass
+
+    def check_source(folder):
+        assert folder == volume
+        raise ArchiveReached()
+
+    monkeypatch.setattr(main, "load_data", check_source)
+    with pytest.raises(ArchiveReached):
+        main.run(SimpleNamespace(full=True))
+    with pytest.raises(ValueError, match="python main.py --full"):
+        main.run(SimpleNamespace(full=False))
 
 
 def test_uiuc_run_metadata_and_line_provenance(tmp_path):
