@@ -2,6 +2,8 @@
 
 AeroForge links public UIUC wind-tunnel measurements to grouped propeller models, inverse design, and editable Fusion geometry. The 345 mm component is an engineering concept for design review.
 
+[Live GitHub Pages site](https://richwokello.github.io/AeroForge_AI/) · [Interactive variable-pitch assembly](https://richwokello.github.io/AeroForge_AI/variable-pitch.html)
+
 ## Run locally
 
 Use Python 3.12. On Windows, `start_windows.bat` starts the Streamlit workspace. The archive study and the six-design historical preview are included.
